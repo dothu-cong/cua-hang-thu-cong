@@ -1,0 +1,539 @@
+[2026-12-19 22:03:46] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 22:03:46] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 22:03:46] payment parent initContent finished
+[2026-12-19 22:03:46] payment cart validated {"cart_id":40}
+[2026-12-19 22:03:46] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 22:03:57] payment.postProcess entered {"bank":"vp"}
+[2026-12-19 22:03:57] payment.initContent entered {"bank":"vp"}
+[2026-12-19 22:03:57] payment parent initContent finished
+[2026-12-19 22:03:57] payment cart validated {"cart_id":40}
+[2026-12-19 22:03:57] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-19 22:04:03] payment.postProcess entered {"bank":"vp"}
+[2026-12-19 22:04:03] payment.validateOrder starting {"cart_id":40,"bank":"vp"}
+[2026-12-19 22:04:03] payment.validateOrder exception {"cart_id":40,"type":"Error","message":"Call to undefined function proc_open()","file":"/home/vol9_5/byethost7.com/b7_43490999/htdocs/vendor/swiftmailer/swiftmailer/lib/classes/Swift/Transport/StreamBuffer.php","line":291}
+[2026-12-19 22:05:21] payment.postProcess entered {"bank":"mb"}
+[2026-12-19 22:05:21] payment.initContent entered {"bank":"mb"}
+[2026-12-19 22:05:21] payment parent initContent finished
+[2026-12-19 22:05:21] payment cart validated {"cart_id":41}
+[2026-12-19 22:05:21] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-19 22:05:30] payment.postProcess entered {"bank":"mb"}
+[2026-12-19 22:05:30] payment.validateOrder starting {"cart_id":41,"bank":"mb"}
+[2026-12-19 22:05:30] payment.validateOrder exception {"cart_id":41,"type":"Error","message":"Call to undefined function proc_open()","file":"/home/vol9_5/byethost7.com/b7_43490999/htdocs/vendor/swiftmailer/swiftmailer/lib/classes/Swift/Transport/StreamBuffer.php","line":291}
+[2026-12-19 22:07:00] payment.postProcess entered {"bank":"mb"}
+[2026-12-19 22:08:07] payment.postProcess entered {"bank":"vietin"}
+[2026-12-19 22:08:07] payment.initContent entered {"bank":"vietin"}
+[2026-12-19 22:08:07] payment parent initContent finished
+[2026-12-19 22:08:07] payment cart validated {"cart_id":42}
+[2026-12-19 22:08:07] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-19 22:08:12] payment.postProcess entered {"bank":"vietin"}
+[2026-12-19 22:08:12] payment.validateOrder starting {"cart_id":42,"bank":"vietin"}
+[2026-12-19 22:08:12] payment.validateOrder exception {"cart_id":42,"type":"Error","message":"Call to undefined function proc_open()","file":"/home/vol9_5/byethost7.com/b7_43490999/htdocs/vendor/swiftmailer/swiftmailer/lib/classes/Swift/Transport/StreamBuffer.php","line":291}
+[2026-12-19 22:15:25] payment.postProcess entered {"bank":"vietin"}
+[2026-12-19 22:16:05] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 22:16:05] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 22:16:05] payment parent initContent finished
+[2026-12-19 22:16:05] payment cart validated {"cart_id":43}
+[2026-12-19 22:16:05] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 22:16:07] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 22:16:07] payment.validateOrder starting {"cart_id":43,"bank":"vcb"}
+[2026-12-19 22:16:08] payment.validateOrder finished {"cart_id":43,"order_id":28}
+[2026-12-19 22:23:39] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 22:23:39] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 22:23:39] payment parent initContent finished
+[2026-12-19 22:23:39] payment cart validated {"cart_id":44}
+[2026-12-19 22:23:39] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 22:28:01] payment.postProcess entered {"bank":"mb"}
+[2026-12-19 22:28:01] payment.initContent entered {"bank":"mb"}
+[2026-12-19 22:28:01] payment parent initContent finished
+[2026-12-19 22:28:01] payment cart validated {"cart_id":44}
+[2026-12-19 22:28:01] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-19 22:32:37] payment.postProcess entered {"bank":"mb"}
+[2026-12-19 22:32:37] payment.initContent entered {"bank":"mb"}
+[2026-12-19 22:32:37] payment parent initContent finished
+[2026-12-19 22:32:37] payment cart validated {"cart_id":44}
+[2026-12-19 22:32:37] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-19 22:44:05] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 22:44:05] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 22:44:05] payment parent initContent finished
+[2026-12-19 22:44:05] payment cart validated {"cart_id":44}
+[2026-12-19 22:44:05] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 22:44:16] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 22:44:16] payment.validateOrder starting {"cart_id":44,"bank":"vcb"}
+[2026-12-19 22:44:16] payment.validateOrder finished {"cart_id":44,"order_id":29}
+[2026-12-19 23:05:02] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:05:02] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:05:03] payment parent initContent finished
+[2026-12-19 23:05:03] payment cart validated {"cart_id":45}
+[2026-12-19 23:05:03] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 23:15:28] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:15:28] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:15:28] payment parent initContent finished
+[2026-12-19 23:15:28] payment cart validated {"cart_id":25}
+[2026-12-19 23:15:28] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 23:20:09] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:20:09] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:20:09] payment parent initContent finished
+[2026-12-19 23:20:09] payment cart validated {"cart_id":45}
+[2026-12-19 23:20:09] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 23:20:36] payment.postProcess entered {"bank":"mb"}
+[2026-12-19 23:20:36] payment.initContent entered {"bank":"mb"}
+[2026-12-19 23:20:36] payment parent initContent finished
+[2026-12-19 23:20:36] payment cart validated {"cart_id":45}
+[2026-12-19 23:20:36] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-19 23:20:49] payment.postProcess entered {"bank":"vietin"}
+[2026-12-19 23:20:49] payment.initContent entered {"bank":"vietin"}
+[2026-12-19 23:20:49] payment parent initContent finished
+[2026-12-19 23:20:49] payment cart validated {"cart_id":45}
+[2026-12-19 23:20:49] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-19 23:20:57] payment.postProcess entered {"bank":"vp"}
+[2026-12-19 23:20:57] payment.initContent entered {"bank":"vp"}
+[2026-12-19 23:20:57] payment parent initContent finished
+[2026-12-19 23:20:57] payment cart validated {"cart_id":45}
+[2026-12-19 23:20:57] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-19 23:21:10] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:21:10] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:21:10] payment parent initContent finished
+[2026-12-19 23:21:10] payment cart validated {"cart_id":45}
+[2026-12-19 23:21:10] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 23:21:17] payment.postProcess entered {"bank":"mb"}
+[2026-12-19 23:21:17] payment.initContent entered {"bank":"mb"}
+[2026-12-19 23:21:17] payment parent initContent finished
+[2026-12-19 23:21:17] payment cart validated {"cart_id":45}
+[2026-12-19 23:21:17] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-19 23:21:25] payment.postProcess entered {"bank":"vietin"}
+[2026-12-19 23:21:25] payment.initContent entered {"bank":"vietin"}
+[2026-12-19 23:21:26] payment parent initContent finished
+[2026-12-19 23:21:26] payment cart validated {"cart_id":45}
+[2026-12-19 23:21:26] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-19 23:21:34] payment.postProcess entered {"bank":"vp"}
+[2026-12-19 23:21:34] payment.initContent entered {"bank":"vp"}
+[2026-12-19 23:21:34] payment parent initContent finished
+[2026-12-19 23:21:34] payment cart validated {"cart_id":45}
+[2026-12-19 23:21:34] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-19 23:24:24] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:24:24] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:24:24] payment parent initContent finished
+[2026-12-19 23:24:24] payment cart validated {"cart_id":45}
+[2026-12-19 23:24:24] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 23:24:31] payment.postProcess entered {"bank":"mb"}
+[2026-12-19 23:24:31] payment.initContent entered {"bank":"mb"}
+[2026-12-19 23:24:31] payment parent initContent finished
+[2026-12-19 23:24:31] payment cart validated {"cart_id":45}
+[2026-12-19 23:24:31] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-19 23:24:41] payment.postProcess entered {"bank":"vietin"}
+[2026-12-19 23:24:41] payment.initContent entered {"bank":"vietin"}
+[2026-12-19 23:24:41] payment parent initContent finished
+[2026-12-19 23:24:41] payment cart validated {"cart_id":45}
+[2026-12-19 23:24:41] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-19 23:24:52] payment.postProcess entered {"bank":"vp"}
+[2026-12-19 23:24:52] payment.initContent entered {"bank":"vp"}
+[2026-12-19 23:24:52] payment parent initContent finished
+[2026-12-19 23:24:52] payment cart validated {"cart_id":45}
+[2026-12-19 23:24:52] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-19 23:25:09] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:25:09] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:25:09] payment parent initContent finished
+[2026-12-19 23:25:09] payment cart validated {"cart_id":45}
+[2026-12-19 23:25:09] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 23:31:06] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:31:06] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:31:06] payment parent initContent finished
+[2026-12-19 23:31:06] payment cart validated {"cart_id":45}
+[2026-12-19 23:31:06] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 23:31:12] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:31:12] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:31:13] payment parent initContent finished
+[2026-12-19 23:31:13] payment cart validated {"cart_id":45}
+[2026-12-19 23:31:13] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 23:38:50] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:38:50] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:38:51] payment parent initContent finished
+[2026-12-19 23:38:51] payment cart validated {"cart_id":45}
+[2026-12-19 23:38:51] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 23:39:22] payment.postProcess entered {"bank":"mb"}
+[2026-12-19 23:39:22] payment.initContent entered {"bank":"mb"}
+[2026-12-19 23:39:22] payment parent initContent finished
+[2026-12-19 23:39:22] payment cart validated {"cart_id":45}
+[2026-12-19 23:39:22] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-19 23:39:34] payment.postProcess entered {"bank":"vp"}
+[2026-12-19 23:39:34] payment.initContent entered {"bank":"vp"}
+[2026-12-19 23:39:35] payment parent initContent finished
+[2026-12-19 23:39:35] payment cart validated {"cart_id":45}
+[2026-12-19 23:39:35] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-19 23:39:50] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:39:50] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:39:50] payment parent initContent finished
+[2026-12-19 23:39:50] payment cart validated {"cart_id":45}
+[2026-12-19 23:39:50] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 23:41:22] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:41:22] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:41:22] payment parent initContent finished
+[2026-12-19 23:41:22] payment cart validated {"cart_id":46}
+[2026-12-19 23:41:22] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 23:41:50] payment.postProcess entered {"bank":"mb"}
+[2026-12-19 23:41:50] payment.initContent entered {"bank":"mb"}
+[2026-12-19 23:41:50] payment parent initContent finished
+[2026-12-19 23:41:50] payment cart validated {"cart_id":46}
+[2026-12-19 23:41:50] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-19 23:42:01] payment.postProcess entered {"bank":"vietin"}
+[2026-12-19 23:42:01] payment.initContent entered {"bank":"vietin"}
+[2026-12-19 23:42:01] payment parent initContent finished
+[2026-12-19 23:42:01] payment cart validated {"cart_id":46}
+[2026-12-19 23:42:01] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-19 23:42:06] payment.postProcess entered {"bank":"vietin"}
+[2026-12-19 23:42:06] payment.validateOrder starting {"cart_id":46,"bank":"vietin"}
+[2026-12-19 23:42:07] payment.validateOrder finished {"cart_id":46,"order_id":30}
+[2026-12-19 23:43:50] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:43:50] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:43:51] payment parent initContent finished
+[2026-12-19 23:43:51] payment cart validated {"cart_id":45}
+[2026-12-19 23:43:51] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-19 23:43:56] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:43:56] payment.validateOrder starting {"cart_id":45,"bank":"vcb"}
+[2026-12-19 23:43:57] payment.validateOrder finished {"cart_id":45,"order_id":31}
+[2026-12-19 23:44:25] payment.postProcess entered {"bank":"mb"}
+[2026-12-19 23:44:25] payment.initContent entered {"bank":"mb"}
+[2026-12-19 23:44:25] payment parent initContent finished
+[2026-12-19 23:44:25] payment cart validated {"cart_id":47}
+[2026-12-19 23:44:25] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-19 23:44:31] payment.postProcess entered {"bank":"mb"}
+[2026-12-19 23:44:31] payment.validateOrder starting {"cart_id":47,"bank":"mb"}
+[2026-12-19 23:44:32] payment.validateOrder finished {"cart_id":47,"order_id":32}
+[2026-12-19 23:55:28] payment.postProcess entered {"bank":"vp"}
+[2026-12-19 23:55:28] payment.initContent entered {"bank":"vp"}
+[2026-12-19 23:55:28] payment parent initContent finished
+[2026-12-19 23:55:28] payment cart validated {"cart_id":48}
+[2026-12-19 23:55:28] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-19 23:57:53] payment.postProcess entered {"bank":"vcb"}
+[2026-12-19 23:57:53] payment.initContent entered {"bank":"vcb"}
+[2026-12-19 23:57:53] payment parent initContent finished
+[2026-12-19 23:57:53] payment cart validated {"cart_id":48}
+[2026-12-19 23:57:53] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 00:02:38] payment.postProcess entered {"bank":"vcb"}
+[2026-12-20 00:02:38] payment.initContent entered {"bank":"vcb"}
+[2026-12-20 00:02:38] payment parent initContent finished
+[2026-12-20 00:02:38] payment cart validated {"cart_id":48}
+[2026-12-20 00:02:38] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 00:02:52] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 00:02:52] payment.initContent entered {"bank":"mb"}
+[2026-12-20 00:02:52] payment parent initContent finished
+[2026-12-20 00:02:52] payment cart validated {"cart_id":48}
+[2026-12-20 00:02:52] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-20 00:03:00] payment.postProcess entered {"bank":"vietin"}
+[2026-12-20 00:03:00] payment.initContent entered {"bank":"vietin"}
+[2026-12-20 00:03:00] payment parent initContent finished
+[2026-12-20 00:03:00] payment cart validated {"cart_id":48}
+[2026-12-20 00:03:00] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-20 00:03:07] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 00:03:07] payment.initContent entered {"bank":"vp"}
+[2026-12-20 00:03:08] payment parent initContent finished
+[2026-12-20 00:03:08] payment cart validated {"cart_id":48}
+[2026-12-20 00:03:08] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-20 00:03:11] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 00:03:11] payment.validateOrder starting {"cart_id":48,"bank":"vp"}
+[2026-12-20 00:03:13] payment.validateOrder finished {"cart_id":48,"order_id":33}
+[2026-12-20 00:05:57] payment.postProcess entered {"bank":"vcb"}
+[2026-12-20 00:05:57] payment.initContent entered {"bank":"vcb"}
+[2026-12-20 00:05:57] payment parent initContent finished
+[2026-12-20 00:05:57] payment cart validated {"cart_id":49}
+[2026-12-20 00:05:57] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 00:06:01] payment.postProcess entered {"bank":"vcb"}
+[2026-12-20 00:06:01] payment.validateOrder starting {"cart_id":49,"bank":"vcb"}
+[2026-12-20 00:06:02] payment.validateOrder finished {"cart_id":49,"order_id":34}
+[2026-12-20 00:10:04] payment.postProcess entered {"bank":""}
+[2026-12-20 00:10:04] payment.initContent entered {"bank":""}
+[2026-12-20 00:10:04] payment parent initContent finished
+[2026-12-20 00:10:04] payment cart validated {"cart_id":50}
+[2026-12-20 00:10:04] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 00:10:20] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 00:10:20] payment.initContent entered {"bank":"mb"}
+[2026-12-20 00:10:20] payment parent initContent finished
+[2026-12-20 00:10:20] payment cart validated {"cart_id":50}
+[2026-12-20 00:10:20] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-20 00:10:28] payment.postProcess entered {"bank":"vietin"}
+[2026-12-20 00:10:28] payment.initContent entered {"bank":"vietin"}
+[2026-12-20 00:10:28] payment parent initContent finished
+[2026-12-20 00:10:28] payment cart validated {"cart_id":50}
+[2026-12-20 00:10:28] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-20 00:10:36] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 00:10:36] payment.initContent entered {"bank":"vp"}
+[2026-12-20 00:10:36] payment parent initContent finished
+[2026-12-20 00:10:36] payment cart validated {"cart_id":50}
+[2026-12-20 00:10:36] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-20 00:10:42] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 00:10:42] payment.validateOrder starting {"cart_id":50,"bank":"vp"}
+[2026-12-20 00:10:42] payment.validateOrder finished {"cart_id":50,"order_id":35}
+[2026-12-20 01:00:23] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 01:00:23] payment.initContent entered {"bank":"mb"}
+[2026-12-20 01:00:23] payment parent initContent finished
+[2026-12-20 01:00:23] payment cart validated {"cart_id":51}
+[2026-12-20 01:00:23] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-20 01:00:36] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 01:00:36] payment.validateOrder starting {"cart_id":51,"bank":"mb"}
+[2026-12-20 01:00:37] payment.validateOrder finished {"cart_id":51,"order_id":36}
+[2026-12-20 01:17:38] payment.postProcess entered {"bank":"vietin"}
+[2026-12-20 01:17:38] payment.initContent entered {"bank":"vietin"}
+[2026-12-20 01:17:38] payment parent initContent finished
+[2026-12-20 01:17:38] payment cart validated {"cart_id":52}
+[2026-12-20 01:17:38] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-20 01:17:42] payment.postProcess entered {"bank":"vietin"}
+[2026-12-20 01:17:42] payment.validateOrder starting {"cart_id":52,"bank":"vietin"}
+[2026-12-20 01:17:43] payment.validateOrder finished {"cart_id":52,"order_id":37}
+[2026-12-20 04:18:26] payment.postProcess entered {"bank":""}
+[2026-12-20 04:18:26] payment.initContent entered {"bank":""}
+[2026-12-20 04:18:27] payment parent initContent finished
+[2026-12-20 04:18:27] payment cart validated {"cart_id":53}
+[2026-12-20 04:18:27] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 04:48:34] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 04:48:34] payment.initContent entered {"bank":"mb"}
+[2026-12-20 04:48:34] payment parent initContent finished
+[2026-12-20 04:48:34] payment cart validated {"cart_id":54}
+[2026-12-20 04:48:34] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-20 04:49:51] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 04:49:51] payment.validateOrder starting {"cart_id":54,"bank":"mb"}
+[2026-12-20 04:49:51] payment.validateOrder finished {"cart_id":54,"order_id":38}
+[2026-12-20 13:14:36] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 13:14:36] payment.initContent entered {"bank":"mb"}
+[2026-12-20 13:14:36] payment parent initContent finished
+[2026-12-20 13:14:36] payment cart validated {"cart_id":56}
+[2026-12-20 13:14:36] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-20 13:23:08] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 13:23:08] payment.initContent entered {"bank":"mb"}
+[2026-12-20 13:23:09] payment parent initContent finished
+[2026-12-20 13:23:09] payment cart validated {"cart_id":56}
+[2026-12-20 13:23:09] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-20 13:23:14] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 13:23:14] payment.initContent entered {"bank":"mb"}
+[2026-12-20 13:23:14] payment parent initContent finished
+[2026-12-20 13:23:14] payment cart validated {"cart_id":56}
+[2026-12-20 13:23:14] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-20 13:25:21] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 13:25:21] payment.initContent entered {"bank":"mb"}
+[2026-12-20 13:25:21] payment parent initContent finished
+[2026-12-20 13:25:21] payment cart validated {"cart_id":56}
+[2026-12-20 13:25:21] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-20 13:28:19] payment.postProcess entered {"bank":""}
+[2026-12-20 13:28:19] payment.initContent entered {"bank":""}
+[2026-12-20 13:28:19] payment parent initContent finished
+[2026-12-20 13:28:19] payment cart validated {"cart_id":56}
+[2026-12-20 13:28:19] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 13:28:27] payment.postProcess entered {"bank":""}
+[2026-12-20 13:28:27] payment.initContent entered {"bank":""}
+[2026-12-20 13:28:27] payment parent initContent finished
+[2026-12-20 13:28:27] payment cart validated {"cart_id":56}
+[2026-12-20 13:28:27] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 13:29:53] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 13:29:53] payment.initContent entered {"bank":"mb"}
+[2026-12-20 13:29:54] payment parent initContent finished
+[2026-12-20 13:29:54] payment cart validated {"cart_id":57}
+[2026-12-20 13:29:54] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-20 13:30:11] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 13:30:11] payment.initContent entered {"bank":"mb"}
+[2026-12-20 13:30:11] payment parent initContent finished
+[2026-12-20 13:30:11] payment cart validated {"cart_id":57}
+[2026-12-20 13:30:11] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-20 13:30:17] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 13:30:17] payment.validateOrder starting {"cart_id":57,"bank":"mb"}
+[2026-12-20 13:30:17] payment.validateOrder finished {"cart_id":57,"order_id":40}
+[2026-12-20 13:30:41] payment.postProcess entered {"bank":""}
+[2026-12-20 13:30:41] payment.initContent entered {"bank":""}
+[2026-12-20 13:30:42] payment parent initContent finished
+[2026-12-20 13:30:42] payment cart validated {"cart_id":56}
+[2026-12-20 13:30:42] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 13:30:55] payment.postProcess entered {"bank":""}
+[2026-12-20 13:30:55] payment.initContent entered {"bank":""}
+[2026-12-20 13:30:55] payment parent initContent finished
+[2026-12-20 13:30:55] payment cart validated {"cart_id":56}
+[2026-12-20 13:30:55] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 13:35:32] payment.postProcess entered {"bank":""}
+[2026-12-20 13:35:32] payment.initContent entered {"bank":""}
+[2026-12-20 13:35:32] payment parent initContent finished
+[2026-12-20 13:35:32] payment cart validated {"cart_id":56}
+[2026-12-20 13:35:33] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 13:35:37] payment.postProcess entered {"bank":""}
+[2026-12-20 13:35:37] payment.initContent entered {"bank":""}
+[2026-12-20 13:35:38] payment parent initContent finished
+[2026-12-20 13:35:38] payment cart validated {"cart_id":56}
+[2026-12-20 13:35:38] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 13:36:23] payment.postProcess entered {"bank":""}
+[2026-12-20 13:36:23] payment.initContent entered {"bank":""}
+[2026-12-20 13:36:23] payment parent initContent finished
+[2026-12-20 13:36:23] payment cart validated {"cart_id":56}
+[2026-12-20 13:36:23] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 13:42:03] payment.postProcess entered {"bank":"vietin"}
+[2026-12-20 13:42:03] payment.initContent entered {"bank":"vietin"}
+[2026-12-20 13:42:03] payment parent initContent finished
+[2026-12-20 13:42:03] payment cart validated {"cart_id":27}
+[2026-12-20 13:42:03] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-20 13:45:30] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 13:45:30] payment.initContent entered {"bank":"vp"}
+[2026-12-20 13:45:30] payment parent initContent finished
+[2026-12-20 13:45:30] payment cart validated {"cart_id":58}
+[2026-12-20 13:45:30] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-20 13:45:48] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 13:45:48] payment.initContent entered {"bank":"vp"}
+[2026-12-20 13:45:48] payment parent initContent finished
+[2026-12-20 13:45:48] payment cart validated {"cart_id":58}
+[2026-12-20 13:45:48] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-20 13:45:55] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 13:45:55] payment.initContent entered {"bank":"vp"}
+[2026-12-20 13:45:56] payment parent initContent finished
+[2026-12-20 13:45:56] payment cart validated {"cart_id":58}
+[2026-12-20 13:45:56] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-20 13:46:00] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 13:46:00] payment.validateOrder starting {"cart_id":58,"bank":"vp"}
+[2026-12-20 13:46:00] payment.validateOrder finished {"cart_id":58,"order_id":41}
+[2026-12-20 13:47:55] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 13:47:55] payment.initContent entered {"bank":"mb"}
+[2026-12-20 13:47:55] payment parent initContent finished
+[2026-12-20 13:47:55] payment cart validated {"cart_id":59}
+[2026-12-20 13:47:55] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-20 13:48:18] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 13:48:18] payment.validateOrder starting {"cart_id":59,"bank":"mb"}
+[2026-12-20 13:48:19] payment.validateOrder finished {"cart_id":59,"order_id":42}
+[2026-12-20 13:50:03] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 13:50:03] payment.initContent entered {"bank":"vp"}
+[2026-12-20 13:50:03] payment parent initContent finished
+[2026-12-20 13:50:03] payment cart validated {"cart_id":60}
+[2026-12-20 13:50:03] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-20 13:52:30] payment.postProcess entered {"bank":""}
+[2026-12-20 13:52:30] payment.initContent entered {"bank":""}
+[2026-12-20 13:52:30] payment parent initContent finished
+[2026-12-20 13:52:30] payment cart validated {"cart_id":56}
+[2026-12-20 13:52:30] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 13:54:31] payment.postProcess entered {"bank":""}
+[2026-12-20 13:54:31] payment.initContent entered {"bank":""}
+[2026-12-20 13:54:31] payment parent initContent finished
+[2026-12-20 13:54:31] payment cart validated {"cart_id":56}
+[2026-12-20 13:54:31] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 13:54:34] payment.postProcess entered {"bank":"vcb"}
+[2026-12-20 13:54:34] payment.validateOrder starting {"cart_id":56,"bank":"vcb"}
+[2026-12-20 13:54:35] payment.validateOrder finished {"cart_id":56,"order_id":43}
+[2026-12-20 13:56:29] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 13:56:29] payment.initContent entered {"bank":"vp"}
+[2026-12-20 13:56:30] payment parent initContent finished
+[2026-12-20 13:56:30] payment cart validated {"cart_id":38}
+[2026-12-20 13:56:30] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-20 14:09:39] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 14:09:39] payment.initContent entered {"bank":"vp"}
+[2026-12-20 14:09:39] payment parent initContent finished
+[2026-12-20 14:09:39] payment cart validated {"cart_id":38}
+[2026-12-20 14:09:40] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-20 14:10:52] payment.postProcess entered {"bank":"vietin"}
+[2026-12-20 14:10:52] payment.initContent entered {"bank":"vietin"}
+[2026-12-20 14:10:52] payment parent initContent finished
+[2026-12-20 14:10:52] payment cart validated {"cart_id":60}
+[2026-12-20 14:10:52] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-20 14:11:05] payment.postProcess entered {"bank":"mb"}
+[2026-12-20 14:11:05] payment.initContent entered {"bank":"mb"}
+[2026-12-20 14:11:05] payment parent initContent finished
+[2026-12-20 14:11:05] payment cart validated {"cart_id":60}
+[2026-12-20 14:11:05] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-20 14:11:20] payment.postProcess entered {"bank":"vietin"}
+[2026-12-20 14:11:20] payment.initContent entered {"bank":"vietin"}
+[2026-12-20 14:11:20] payment parent initContent finished
+[2026-12-20 14:11:20] payment cart validated {"cart_id":38}
+[2026-12-20 14:11:20] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-20 14:11:41] payment.postProcess entered {"bank":""}
+[2026-12-20 14:11:41] payment.initContent entered {"bank":""}
+[2026-12-20 14:11:41] payment parent initContent finished
+[2026-12-20 14:11:41] payment cart validated {"cart_id":60}
+[2026-12-20 14:11:42] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 14:23:53] payment.postProcess entered {"bank":"vietin"}
+[2026-12-20 14:23:53] payment.initContent entered {"bank":"vietin"}
+[2026-12-20 14:23:53] payment parent initContent finished
+[2026-12-20 14:23:53] payment cart validated {"cart_id":60}
+[2026-12-20 14:23:53] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-20 14:27:44] payment.postProcess entered {"bank":"vietin"}
+[2026-12-20 14:27:44] payment.initContent entered {"bank":"vietin"}
+[2026-12-20 14:27:44] payment parent initContent finished
+[2026-12-20 14:27:44] payment cart validated {"cart_id":38}
+[2026-12-20 14:27:44] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-20 14:29:26] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 14:29:26] payment.initContent entered {"bank":"vp"}
+[2026-12-20 14:29:26] payment parent initContent finished
+[2026-12-20 14:29:26] payment cart validated {"cart_id":60}
+[2026-12-20 14:29:26] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-20 14:30:40] payment.postProcess entered {"bank":""}
+[2026-12-20 14:30:40] payment.initContent entered {"bank":""}
+[2026-12-20 14:30:40] payment parent initContent finished
+[2026-12-20 14:30:40] payment cart validated {"cart_id":61}
+[2026-12-20 14:30:40] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-20 14:33:48] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 14:33:48] payment.initContent entered {"bank":"vp"}
+[2026-12-20 14:33:48] payment parent initContent finished
+[2026-12-20 14:33:48] payment cart validated {"cart_id":38}
+[2026-12-20 14:33:48] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-20 14:33:51] payment.postProcess entered {"bank":"vp"}
+[2026-12-20 14:33:51] payment.validateOrder starting {"cart_id":38,"bank":"vp"}
+[2026-12-20 14:33:52] payment.validateOrder finished {"cart_id":38,"order_id":44}
+[2026-12-21 00:32:20] payment.postProcess entered {"bank":"vcb"}
+[2026-12-21 00:32:20] payment.initContent entered {"bank":"vcb"}
+[2026-12-21 00:32:20] payment parent initContent finished
+[2026-12-21 00:32:20] payment cart validated {"cart_id":63}
+[2026-12-21 00:32:20] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-21 00:45:22] payment.postProcess entered {"bank":"vietin"}
+[2026-12-21 00:45:22] payment.initContent entered {"bank":"vietin"}
+[2026-12-21 00:45:22] payment parent initContent finished
+[2026-12-21 00:45:22] payment cart validated {"cart_id":60}
+[2026-12-21 00:45:22] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-21 00:45:25] payment.postProcess entered {"bank":"vietin"}
+[2026-12-21 00:45:25] payment.validateOrder starting {"cart_id":60,"bank":"vietin"}
+[2026-12-21 00:45:26] payment.validateOrder finished {"cart_id":60,"order_id":45}
+[2026-12-21 07:58:35] payment.postProcess entered {"bank":"mb"}
+[2026-12-21 07:58:35] payment.initContent entered {"bank":"mb"}
+[2026-12-21 07:58:36] payment parent initContent finished
+[2026-12-21 07:58:36] payment cart validated {"cart_id":63}
+[2026-12-21 07:58:36] payment template assigned {"template":"payment.tpl","bank":"mb"}
+[2026-12-21 13:46:24] payment.postProcess entered {"bank":"vietin"}
+[2026-12-21 13:46:24] payment.initContent entered {"bank":"vietin"}
+[2026-12-21 13:46:24] payment parent initContent finished
+[2026-12-21 13:46:24] payment cart validated {"cart_id":64}
+[2026-12-21 13:46:24] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-21 17:50:52] payment.postProcess entered {"bank":"vietin"}
+[2026-12-21 17:50:52] payment.initContent entered {"bank":"vietin"}
+[2026-12-21 17:50:52] payment parent initContent finished
+[2026-12-21 17:50:52] payment cart validated {"cart_id":67}
+[2026-12-21 17:50:52] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-21 19:31:04] payment.postProcess entered {"bank":""}
+[2026-12-21 19:31:04] payment.initContent entered {"bank":""}
+[2026-12-21 19:31:04] payment parent initContent finished
+[2026-12-21 19:31:04] payment cart validated {"cart_id":67}
+[2026-12-21 19:31:04] payment template assigned {"template":"payment.tpl","bank":"vcb"}
+[2026-12-21 19:38:29] payment.postProcess entered {"bank":"vcb"}
+[2026-12-21 19:38:29] payment.validateOrder starting {"cart_id":67,"bank":"vcb"}
+[2026-12-21 19:38:31] payment.validateOrder finished {"cart_id":67,"order_id":46}
+[2026-12-22 19:41:36] payment.postProcess entered {"bank":"vp"}
+[2026-12-22 19:41:36] payment.initContent entered {"bank":"vp"}
+[2026-12-22 19:41:36] payment parent initContent finished
+[2026-12-22 19:41:36] payment cart validated {"cart_id":63}
+[2026-12-22 19:41:36] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-22 19:41:38] payment.postProcess entered {"bank":"vp"}
+[2026-12-22 19:41:38] payment.validateOrder starting {"cart_id":63,"bank":"vp"}
+[2026-12-22 19:41:39] payment.validateOrder finished {"cart_id":63,"order_id":47}
+[2026-12-22 22:48:36] payment.postProcess entered {"bank":"vp"}
+[2026-12-22 22:48:36] payment.initContent entered {"bank":"vp"}
+[2026-12-22 22:48:36] payment parent initContent finished
+[2026-12-22 22:48:36] payment cart validated {"cart_id":69}
+[2026-12-22 22:48:36] payment template assigned {"template":"payment.tpl","bank":"vp"}
+[2026-12-22 22:48:41] payment.postProcess entered {"bank":"vp"}
+[2026-12-22 22:48:41] payment.validateOrder starting {"cart_id":69,"bank":"vp"}
+[2026-12-22 22:48:42] payment.validateOrder finished {"cart_id":69,"order_id":48}
+[2026-12-22 22:50:04] payment.postProcess entered {"bank":"vietin"}
+[2026-12-22 22:50:04] payment.initContent entered {"bank":"vietin"}
+[2026-12-22 22:50:04] payment parent initContent finished
+[2026-12-22 22:50:04] payment cart validated {"cart_id":64}
+[2026-12-22 22:50:04] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-22 22:50:06] payment.postProcess entered {"bank":"vietin"}
+[2026-12-22 22:50:06] payment.validateOrder starting {"cart_id":64,"bank":"vietin"}
+[2026-12-22 22:50:07] payment.validateOrder finished {"cart_id":64,"order_id":49}
+[2026-12-22 23:00:35] payment.postProcess entered {"bank":"vietin"}
+[2026-12-22 23:00:35] payment.initContent entered {"bank":"vietin"}
+[2026-12-22 23:00:35] payment parent initContent finished
+[2026-12-22 23:00:35] payment cart validated {"cart_id":68}
+[2026-12-22 23:00:35] payment template assigned {"template":"payment.tpl","bank":"vietin"}
+[2026-12-22 23:00:57] payment.postProcess entered {"bank":"vietin"}
+[2026-12-22 23:00:57] payment.initContent entered {"bank":"vietin"}
+[2026-12-22 23:00:57] payment parent initContent finished
+[2026-12-22 23:00:57] payment cart validated {"cart_id":68}
+[2026-12-22 23:00:57] payment template assigned {"template":"payment.tpl","bank":"vietin"}

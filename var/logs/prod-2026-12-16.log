@@ -1,0 +1,5 @@
+[2026-12-16 23:09:19] request.INFO: Matched route "api_translation_value_edit". {"route":"api_translation_value_edit","route_parameters":{"_route":"api_translation_value_edit","_controller":"prestashop.core.api.translation.controller:translationEditAction","_legacy_controller":"AdminTranslations"},"request_uri":"https://handmade.byethost7.com/admin198k3u1bfjroike4bqh/index.php/api/translations/edit?_token=IbuoDlEWVBG8IZaHquzb6Z5U3tB1DaJ6Xt_C6D0My7Q","method":"POST"} []
+[2026-12-16 23:09:19] security.DEBUG: Read existing security token from the session. {"key":"_security_main","token_class":"Symfony\\Component\\Security\\Core\\Authentication\\Token\\UsernamePasswordToken"} []
+[2026-12-16 23:09:19] security.DEBUG: User was reloaded from a user provider. {"provider":"PrestaShopBundle\\Security\\Admin\\EmployeeProvider","username":"dothucong123@gmail.com"} []
+[2026-12-16 23:09:19] app.ERROR: No result was found for query although at least one row was expected. {"object_type":"Translation"} []
+[2026-12-16 23:09:22] security.DEBUG: Stored the security token in the session. {"key":"_security_main"} []

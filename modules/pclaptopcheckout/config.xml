@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>pclaptopcheckout</name>
+    <displayName><![CDATA[HT SHOP - Bank Transfer Demo]]></displayName>
+    <version><![CDATA[2.2.4]]></version>
+    <description><![CDATA[PrestaShop 8.2.x build. Four-bank selection and demo confirmation flow; not connected to any bank.]]></description>
+    <author><![CDATA[HT SHOP]]></author>
+    <tab><![CDATA[payments_gateways]]></tab>
+    <is_configurable>0</is_configurable>
+    <need_instance>0</need_instance>
+</module>

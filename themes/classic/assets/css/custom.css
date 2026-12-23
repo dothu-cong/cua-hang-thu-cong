@@ -1,0 +1,214 @@
+/* ================= CUSTOM THEME HANDMADE (PRESTASHOP CLASSIC) ================= */
+
+/* 1. MENU ĐIỀU HƯỚNG (HEADER) */
+#header .header-nav {
+  background-color: #f6e3ea !important; /* SỬA MÀU: dải thông báo / thanh trên cùng */
+  border-bottom: 1px solid #ead0da;
+}
+
+#header .header-top {
+  background-color: #fffaf7 !important; /* SỬA MÀU: nền khu vực logo + menu */
+}
+
+#header .header-top a,
+#_desktop_top_menu .top-menu > li > a,
+#_desktop_top_menu .top-menu .dropdown-item {
+  color: #4a2c2a !important; /* SỬA MÀU: chữ menu */
+}
+
+#_desktop_top_menu .top-menu > li > a:hover,
+#_desktop_top_menu .top-menu .dropdown-item:hover {
+  color: #c85a7c !important; /* SỬA MÀU: chữ menu khi rê chuột */
+}
+
+
+/* 2. PHẦN NỘI DUNG CHÍNH (MAIN) */
+body#index,
+body,
+#wrapper,
+#main {
+  background-color: #fdf8f4 !important; /* SỬA MÀU: nền main toàn trang */
+}
+
+#wrapper .container,
+#content-wrapper {
+  background-color: transparent !important;
+}
+
+/* 3. FOOTER */
+#footer,
+#footer .footer-container {
+  background-color: #3b2421 !important; /* SỬA MÀU: nền footer */
+  color: #f7ece8 !important; /* SỬA MÀU: chữ thường trong footer */
+}
+
+#footer a,
+#footer .h3,
+#footer .footer-title,
+#footer .block-contact .block-contact-title {
+  color: #ffe4ec !important; /* SỬA MÀU: tiêu đề & link trong footer */
+}
+
+#footer a:hover {
+  color: #ffd166 !important; /* SỬA MÀU: link footer khi rê chuột */
+}
+/* ================= ĐỔI MÀU GIỎ HÀNG (CART) SANG HỒNG ================= */
+#header .blockcart,
+#header .blockcart .header,
+#header .blockcart a,
+#_desktop_cart .blockcart,
+#_desktop_cart .blockcart > div {
+  background-color: #ec7fa9 !important; /* Nền hồng chính */
+  border-color: #ec7fa9 !important;
+  color: #ffffff !important;
+}
+
+#header .blockcart:hover,
+#header .blockcart .header:hover,
+#_desktop_cart .blockcart:hover,
+#_desktop_cart .blockcart > div:hover {
+  background-color: #d95d8d !important; /* Hồng đậm khi rê chuột */
+  border-color: #d95d8d !important;
+}
+
+#header .blockcart i,
+#header .blockcart .cart-products-count,
+#_desktop_cart .blockcart i,
+#_desktop_cart .blockcart .cart-products-count {
+  color: #ffffff !important;
+}
+/* Pastel pink buttons - PrestaShop 8 Classic */
+:root,
+body,
+#blockcart-modal,
+.modal,
+.page-order,
+#checkout {
+  --pink-btn: #f4a7c1;
+  --pink-btn-hover: #e589a9;
+  --pink-btn-text: #4a2c2a;
+}
+
+#blockcart-modal .modal-body a,
+#blockcart-modal .modal-body button,
+#blockcart-modal .modal-body .btn,
+#blockcart-modal .modal-body .btn-primary,
+#blockcart-modal .modal-footer a,
+#blockcart-modal .modal-footer button,
+#blockcart-modal .modal-footer .btn,
+#blockcart-modal .modal-footer .btn-primary,
+#blockcart-modal .cart-content-btn a,
+#blockcart-modal .cart-content-btn button,
+#blockcart-modal .cart-content-btn .btn,
+#blockcart-modal .cart-content-btn .btn-primary,
+#blockcart-modal a.btn.btn-primary,
+#blockcart-modal button.btn.btn-primary,
+.add-to-cart,
+button.add-to-cart,
+a.add-to-cart,
+input.add-to-cart,
+button[data-button-action="add-to-cart"],
+#add-to-cart-or-refresh .add-to-cart,
+#add-to-cart-or-refresh button,
+.product-add-to-cart button,
+.product-actions button.add-to-cart,
+.quickview .add-to-cart,
+.js-product-miniature .add-to-cart,
+.cart-detailed-actions a.btn-primary,
+.cart-detailed-actions button.btn-primary,
+#order .btn-primary,
+#checkout .btn-primary,
+.btn.btn-primary.continue,
+button[name="confirmDeliveryOption"],
+#payment-confirmation button[type="submit"],
+.js-terms + .ps-shown-by-js button,
+.btn-primary {
+  background: #f4a7c1 !important;
+  background-color: #f4a7c1 !important;
+  border-color: #f4a7c1 !important;
+  color: #4a2c2a !important;
+}
+
+#blockcart-modal .modal-body a:hover,
+#blockcart-modal .modal-body button:hover,
+#blockcart-modal .modal-body .btn:hover,
+#blockcart-modal .modal-footer a:hover,
+#blockcart-modal .modal-footer button:hover,
+#blockcart-modal .cart-content-btn a:hover,
+#blockcart-modal .cart-content-btn button:hover,
+#blockcart-modal a.btn.btn-primary:hover,
+#blockcart-modal button.btn.btn-primary:hover,
+.add-to-cart:hover,
+button.add-to-cart:hover,
+a.add-to-cart:hover,
+button[data-button-action="add-to-cart"]:hover,
+#add-to-cart-or-refresh button:hover,
+.product-add-to-cart button:hover,
+.quickview .add-to-cart:hover,
+.cart-detailed-actions a.btn-primary:hover,
+#order .btn-primary:hover,
+#checkout .btn-primary:hover,
+.btn.btn-primary.continue:hover,
+button[name="confirmDeliveryOption"]:hover,
+#payment-confirmation button[type="submit"]:hover,
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background: #e589a9 !important;
+  background-color: #e589a9 !important;
+  border-color: #e589a9 !important;
+  color: #ffffff !important;
+}
+
+#blockcart-modal .btn i,
+#blockcart-modal a i,
+#blockcart-modal button i,
+.add-to-cart i,
+.btn-primary i,
+.btn-primary .material-icons {
+  color: currentColor !important;
+}
+/* Nut CONTINUE o buoc Personal Information / Addresses + link xanh o checkout */
+#checkout-personal-information-step .btn,
+#checkout-personal-information-step .btn-primary,
+#checkout-personal-information-step button[type="submit"],
+#checkout-addresses-step .btn,
+#checkout-addresses-step .btn-primary,
+#checkout-addresses-step button[type="submit"],
+.js-customer-form button[type="submit"],
+.js-customer-form .btn-primary,
+#customer-form button[type="submit"],
+#customer-form .btn-primary,
+.checkout-step .btn-primary,
+.checkout-step button[type="submit"],
+.step-content .btn-primary,
+.step-content button[type="submit"],
+.form-footer button[type="submit"],
+.form-footer .btn-primary {
+  background: #f4a7c1 !important;
+  background-color: #f4a7c1 !important;
+  border-color: #f4a7c1 !important;
+  color: #4a2c2a !important;
+}
+
+#checkout-personal-information-step .btn:hover,
+#checkout-personal-information-step button[type="submit"]:hover,
+#checkout-addresses-step .btn:hover,
+#checkout-addresses-step button[type="submit"]:hover,
+.js-customer-form button[type="submit"]:hover,
+#customer-form button[type="submit"]:hover,
+.checkout-step .btn-primary:hover,
+.checkout-step button[type="submit"]:hover,
+.form-footer button[type="submit"]:hover {
+  background: #e589a9 !important;
+  background-color: #e589a9 !important;
+  border-color: #e589a9 !important;
+  color: #ffffff !important;
+}
+
+/* Neu muon doi luon chu xanh "thuu Dang" / "Log out" sang hong dam */
+.identity a,
+.js-customer-form a,
+.checkout-step a:not(.btn) {
+  color: #d96b94 !important;
+}

@@ -1,0 +1,536 @@
+
+/* =========================================
+   HT SHOP - VCB DEMO BANKING
+   Modern banking interface
+   ========================================= */
+
+/* Tổng thể */
+.vcb-demo-wrap {
+    max-width: 720px;
+    margin: 35px auto;
+    padding: 0 15px;
+    color: #26372f;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.vcb-demo-wrap * {
+    box-sizing: border-box;
+}
+
+/* Thanh cảnh báo */
+.vcb-demo-warning-top {
+    padding: 13px 16px;
+    background: #fff5d9;
+    border: 1px solid #ead28a;
+    border-radius: 8px 8px 0 0;
+    color: #765816;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.vcb-warning-icon {
+    margin-right: 5px;
+}
+
+/* Khung nội dung */
+.vcb-demo-panel {
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #dce7df;
+    border-top: 0;
+    border-radius: 0 0 9px 9px;
+    box-shadow: 0 6px 24px rgba(26, 75, 45, 0.07);
+}
+
+/* Thương hiệu */
+.vcb-demo-header {
+    margin-bottom: 25px;
+}
+
+.vcb-demo-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #16864a;
+}
+
+.vcb-demo-logo {
+    width: 70px;
+    height: 66px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #16864a;
+    border-radius: 7px;
+    color: #fff;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.vcb-demo-logo small {
+    margin-top: 3px;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.vcb-demo-brand-text strong,
+.vcb-demo-brand-text small {
+    display: block;
+}
+
+.vcb-demo-brand-text strong {
+    color: #147a43;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+.vcb-demo-brand-text small {
+    margin-top: 4px;
+    color: #75847a;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* Nhãn giao dịch */
+.vcb-demo-secure {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    padding: 7px 12px;
+    background: #edf7f0;
+    border: 1px solid #d8eadf;
+    border-radius: 5px;
+    color: #147a43;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.vcb-lock-icon {
+    font-size: 15px;
+}
+
+/* Tiêu đề xác nhận */
+.vcb-demo-heading {
+    margin: 22px 0 26px;
+}
+
+.vcb-demo-step {
+    display: inline-block;
+    padding: 5px 9px;
+    background: #edf7f0;
+    border-radius: 4px;
+    color: #16864a;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+
+.vcb-demo-heading h1 {
+    margin: 12px 0 8px;
+    color: #26372f;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.vcb-demo-heading p {
+    margin: 0;
+    color: #718078;
+    font-size: 14px;
+}
+
+/* Trạng thái giao dịch thất bại */
+.vcb-demo-status {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 22px 0;
+    padding: 15px;
+    border-radius: 7px;
+}
+
+.vcb-status-failed {
+    background: #fff3f2;
+    border: 1px solid #f0d1ce;
+    color: #a52d2d;
+}
+
+.vcb-status-symbol {
+    flex-shrink: 0;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.vcb-demo-status strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.vcb-demo-status p {
+    margin: 0;
+    color: #8c5551;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Thông tin giao dịch */
+.vcb-demo-transaction {
+    margin-top: 24px;
+}
+
+.vcb-section-title {
+    margin-bottom: 13px;
+    color: #315b43;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.vcb-section-icon {
+    margin-right: 6px;
+}
+
+.vcb-demo-details {
+    padding: 13px 17px;
+    background: #f6f9f7;
+    border: 1px solid #e0e9e3;
+    border-radius: 7px;
+}
+
+.vcb-detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid #e3ebe5;
+}
+
+.vcb-detail-row:last-child {
+    border-bottom: 0;
+}
+
+.vcb-detail-row span {
+    color: #718078;
+    font-size: 13px;
+}
+
+.vcb-detail-row strong {
+    color: #293c30;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: right;
+}
+
+.vcb-amount-row strong {
+    color: #16864a;
+    font-size: 23px;
+}
+
+/* Lưu ý an toàn */
+.vcb-demo-security {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin: 23px 0;
+    padding: 14px 15px;
+    background: #fff9ec;
+    border: 1px solid #f0e3c5;
+    border-left: 4px solid #dfa72e;
+    border-radius: 5px;
+}
+
+.vcb-security-symbol {
+    flex-shrink: 0;
+    color: #16864a;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.vcb-demo-security strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #66501b;
+    font-size: 14px;
+}
+
+.vcb-demo-security p {
+    margin: 0;
+    color: #6c6044;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Khu vực lựa chọn kết quả */
+.vcb-demo-actions {
+    margin-top: 24px;
+}
+
+.vcb-actions-title {
+    margin-bottom: 12px;
+    color: #315b43;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.vcb-demo-actions form {
+    margin: 0;
+}
+
+/* Hai nút thao tác */
+.vcb-demo-panel button {
+    display: block;
+    width: 100%;
+    min-height: 49px;
+    margin: 10px 0;
+    padding: 13px 16px;
+    border: 0;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.18s ease;
+}
+
+.vcb-demo-success {
+    background: #16864a;
+    color: #fff;
+}
+
+.vcb-demo-success:hover {
+    background: #106b3a;
+}
+
+.vcb-button-check {
+    margin-right: 5px;
+}
+
+.vcb-demo-failure {
+    background: #f0f3f1;
+    border: 1px solid #d9e2dc !important;
+    color: #3d4b42;
+}
+
+.vcb-demo-failure:hover {
+    background: #e5ebe7;
+}
+
+/* Quay lại cửa hàng */
+.vcb-demo-back {
+    display: block;
+    margin: 22px 0;
+    color: #16864a;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+}
+
+.vcb-demo-back:hover {
+    color: #106b3a;
+    text-decoration: underline;
+}
+
+/* Chân trang */
+.vcb-demo-footer {
+    margin-top: 25px;
+    padding-top: 17px;
+    border-top: 1px solid #edf1ee;
+    color: #89948d;
+    font-size: 10px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+.vcb-demo-footer strong,
+.vcb-demo-footer span {
+    display: inline-block;
+    margin: 2px;
+}
+
+.vcb-demo-footer small {
+    display: block;
+    margin-top: 4px;
+    font-size: 9px;
+}
+
+/* Responsive - điện thoại */
+@media (max-width: 600px) {
+    .vcb-demo-wrap {
+        margin: 15px auto;
+        padding: 0 10px;
+    }
+
+    .vcb-demo-panel {
+        padding: 19px 15px;
+    }
+
+    .vcb-demo-brand-text strong {
+        font-size: 16px;
+    }
+
+    .vcb-demo-brand-text small {
+        font-size: 9px;
+    }
+
+    .vcb-demo-heading h1 {
+        font-size: 22px;
+    }
+
+    .vcb-detail-row {
+        gap: 8px;
+    }
+
+    .vcb-detail-row span {
+        font-size: 12px;
+    }
+
+    .vcb-detail-row strong {
+        font-size: 13px;
+    }
+
+    .vcb-amount-row strong {
+        font-size: 19px;
+    }
+}
+/* Thu nhỏ logo Vietcombank Demo tại trang thanh toán */
+#checkout .payment-options img[src*="vietcombank-demo.svg"],
+#checkout-payment-step img[src*="vietcombank-demo.svg"] {
+    width: 100px !important;
+    max-width: 100px !important;
+    height: auto !important;
+    max-height: 33px !important;
+    object-fit: contain;
+}
+/* QR DEMO - scan to open the secure demo confirmation page */
+.vcb-qr-section{margin:25px 0;padding:22px 15px;text-align:center;background:#fbfdfb;border:1px solid #dce9df;border-radius:8px}
+.vcb-qr-frame{display:inline-flex;align-items:center;justify-content:center;width:230px;height:230px;margin:12px auto;padding:12px;background:#fff;border:1px solid #e0e8e2;border-radius:8px}
+.vcb-qr-frame img{display:block;width:100%;height:100%;object-fit:contain}
+.vcb-qr-caption{margin:8px 0 3px;color:#405b49;font-size:13px}
+.vcb-qr-expiry{margin:0;color:#78867d;font-size:12px}
+.vcb-qr-disclaimer{margin:14px auto 0;max-width:520px;padding:9px;background:#fff5dc;border:1px solid #ecd89e;border-radius:5px;color:#795c18;font-size:10px;font-weight:700;line-height:1.5}
+.vcb-qr-error{color:#a52d2d;font-size:13px}
+.vcb-status-success{background:#edf8f0;border:1px solid #cce8d3;color:#16733e}
+.vcb-status-success p{color:#416d50}
+.vcb-phone-title{margin:12px 0 18px;color:#26372f;font-size:23px;text-align:center}
+.vcb-phone-confirm{max-width:600px}
+.vcb-phone-confirm form{margin-top:20px}
+@media(max-width:600px){.vcb-qr-frame{width:205px;height:205px}.vcb-qr-section{padding:18px 10px}.vcb-phone-title{font-size:20px}}
+
+
+
+
+/* QR DEMO - căn giữa tuyệt đối */
+.vcb-qr-section {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+    text-align: center !important;
+}
+
+.vcb-qr-section .vcb-section-title {
+    align-self: stretch !important;
+    width: 100% !important;
+    text-align: center !important;
+}
+
+.vcb-qr-section .vcb-qr-frame {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 auto !important;
+    width: 260px !important;
+    height: 260px !important;
+    margin: 16px auto !important;
+    padding: 10px !important;
+    box-sizing: border-box !important;
+}
+
+.vcb-qr-section .vcb-qr-frame img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    object-fit: contain !important;
+}
+
+.vcb-qr-section .vcb-qr-caption,
+.vcb-qr-section .vcb-qr-expiry,
+.vcb-qr-section .vcb-qr-disclaimer {
+    width: 100% !important;
+    text-align: center !important;
+}
+
+@media (max-width: 600px) {
+    .vcb-qr-section .vcb-qr-frame {
+        width: 230px !important;
+        height: 230px !important;
+    }
+}
+
+/* =========================================
+   QR DEMO - CAN GIUA VA TANG KICH THUOC
+   ========================================= */
+
+.vcb-demo-wrap .vcb-demo-panel .vcb-qr-section {
+    display: block !important;
+    width: 100% !important;
+    margin: 25px auto !important;
+    padding: 22px 15px !important;
+    text-align: center !important;
+}
+
+.vcb-demo-wrap .vcb-demo-panel .vcb-qr-section .vcb-section-title {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+}
+
+.vcb-demo-wrap .vcb-demo-panel .vcb-qr-section .vcb-qr-frame {
+    display: block !important;
+    width: 280px !important;
+    height: 280px !important;
+    margin: 18px auto !important;
+    padding: 10px !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+}
+
+.vcb-demo-wrap .vcb-demo-panel .vcb-qr-section .vcb-qr-frame img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 auto !important;
+    object-fit: contain !important;
+}
+
+.vcb-demo-wrap .vcb-demo-panel .vcb-qr-section .vcb-qr-caption,
+.vcb-demo-wrap .vcb-demo-panel .vcb-qr-section .vcb-qr-expiry,
+.vcb-demo-wrap .vcb-demo-panel .vcb-qr-section .vcb-qr-disclaimer {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+}
+
+@media (max-width: 600px) {
+    .vcb-demo-wrap .vcb-demo-panel .vcb-qr-section .vcb-qr-frame {
+        width: 240px !important;
+        height: 240px !important;
+    }
+}
+

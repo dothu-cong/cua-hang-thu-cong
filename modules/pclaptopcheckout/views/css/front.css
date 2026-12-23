@@ -1,0 +1,742 @@
+/* =========================================================
+   HT SHOP - STYLESHEET CHÍNH CHO MODULE THANH TOÁN (v2.3.1)
+   ========================================================= */
+
+/* 1. ICON PHƯƠNG THỨC THANH TOÁN Ở TRANG CHECKOUT */
+.payment-option label[for^="payment-option-"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.payment-option label[for^="payment-option-"] img,
+.payment-option .payment-option-logo {
+    width: 24px !important;
+    height: 24px !important;
+    max-width: 24px !important;
+    object-fit: contain;
+    margin: 0 !important;
+    display: inline-block !important;
+    vertical-align: middle;
+}
+
+/* 2. KHUNG CHỌN 4 NGÂN HÀNG Ở TRANG CHECKOUT */
+.pc-bank-selector,
+.pclaptop-bank-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 12px 0;
+}
+
+@media (max-width: 576px) {
+    .pc-bank-selector,
+    .pclaptop-bank-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+.pc-bank-option,
+.pclaptop-bank-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 10px;
+    background: #ffffff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.pc-bank-option:hover,
+.pclaptop-bank-item:hover {
+    border-color: #94a3b8;
+    background: #f8fafc;
+}
+
+.pc-bank-option.is-selected,
+.pc-bank-option.active,
+.pclaptop-bank-item.active {
+    border-color: #007a3d;
+    background: #eef8f2;
+    box-shadow: 0 2px 8px rgba(0, 122, 61, 0.12);
+}
+
+/* 3. BẢNG MÀU ĐỘNG CHO 4 NGÂN HÀNG */
+.pc-bank-page {
+    --ht-accent: #007a3d;
+    --ht-accent-hover: #006130;
+    --ht-accent-soft: #eef8f2;
+    --ht-accent-border: #bfe3cd;
+    min-height: 100vh;
+    background-color: #f3f5f8;
+    padding: 28px 16px 48px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #1e293b;
+    box-sizing: border-box;
+}
+
+.pc-bank-page *,
+.pc-bank-page *::before,
+.pc-bank-page *::after {
+    box-sizing: border-box;
+}
+
+/* Vietcombank */
+.pc-bank-page--vcb {
+    --ht-accent: #007a3d;
+    --ht-accent-hover: #006130;
+    --ht-accent-soft: #eef8f2;
+    --ht-accent-border: #bfe3cd;
+}
+
+/* MB Bank */
+.pc-bank-page--mb {
+    --ht-accent: #141ed2;
+    --ht-accent-hover: #0f17a8;
+    --ht-accent-soft: #eef0ff;
+    --ht-accent-border: #c2c8ff;
+}
+
+/* VietinBank */
+.pc-bank-page--vietin {
+    --ht-accent: #005aab;
+    --ht-accent-hover: #004685;
+    --ht-accent-soft: #edf5fc;
+    --ht-accent-border: #b8d7f5;
+}
+
+/* VPBank */
+.pc-bank-page--vp {
+    --ht-accent: #e31b23;
+    --ht-accent-hover: #be141b;
+    --ht-accent-soft: #fef2f2;
+    --ht-accent-border: #fecaca;
+}
+
+/* 4. KHUNG CHÍNH GIỮA MÀN HÌNH */
+.pc-bank-shell {
+    max-width: 960px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    padding: 28px 32px;
+}
+
+/* 5. HEADER THƯƠNG HIỆU & LOGO TRÒN HỒNG */
+.pc-bank-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eef2f6;
+}
+
+.pc-bank-brand--with-logo {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.pc-bank-brand__logo {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1.5px solid #f3d1dc;
+    background: #ffffff;
+    flex-shrink: 0;
+    box-shadow: 0 2px 6px rgba(219, 39, 119, 0.12);
+}
+
+.pc-bank-brand__text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.pc-bank-brand__name {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    color: var(--ht-accent);
+    line-height: 1.2;
+}
+
+.pc-bank-brand__caption {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    color: #64748b;
+    text-transform: uppercase;
+}
+
+.pc-bank-secure {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #475569;
+    letter-spacing: 0.4px;
+}
+
+.pc-bank-secure i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--ht-accent);
+    display: inline-block;
+}
+
+/* 6. THÔNG BÁO LỖI (NẾU CÓ) */
+.pc-bank-error {
+    margin-top: 18px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* 7. THANH TIÊU ĐỀ NGÂN HÀNG ĐÃ CHỌN */
+.pc-bank-titlebar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 0;
+    border-bottom: 1px solid #eef2f6;
+}
+
+.pc-bank-kicker {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: var(--ht-accent);
+    margin-bottom: 6px;
+}
+
+.pc-bank-titlebar h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.25;
+}
+
+.pc-bank-titlebar p {
+    margin: 0;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.pc-bank-selected {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    border-radius: 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    flex-shrink: 0;
+}
+
+.pc-bank-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    height: 36px;
+    padding: 0 10px;
+    border-radius: 8px;
+    background-color: var(--ht-accent);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.pc-bank-selected small {
+    display: block;
+    font-size: 11.5px;
+    color: #64748b;
+    line-height: 1.2;
+}
+
+.pc-bank-selected strong {
+    display: block;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 2px;
+}
+
+/* 8. BỐ CỤC 2 CỘT CHI TIẾT CHUYỂN KHOẢN & MÃ QR */
+.pc-bank-detail {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 22px;
+    margin-top: 24px;
+}
+
+.pc-bank-info-card,
+.pc-bank-qr-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 22px;
+}
+
+.pc-bank-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 16px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.pc-bank-heading-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: var(--ht-accent-soft);
+    color: var(--ht-accent);
+    border: 1px solid var(--ht-accent-border);
+    font-size: 12.5px;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.pc-bank-card-heading h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.pc-bank-card-heading p {
+    margin: 2px 0 0;
+    font-size: 12.5px;
+    color: #64748b;
+}
+
+/* Các dòng thông tin chuyển khoản */
+.pc-bank-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 11px 0;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 14px;
+}
+
+.pc-bank-row span {
+    color: #64748b;
+}
+
+.pc-bank-row b {
+    color: #0f172a;
+    font-weight: 700;
+    text-align: right;
+}
+
+.pc-bank-account b {
+    color: var(--ht-accent);
+    font-size: 15px;
+    letter-spacing: 0.4px;
+}
+
+/* Badge mã tham chiếu */
+.pc-ref-badge {
+    background-color: var(--ht-accent-soft);
+    color: var(--ht-accent) !important;
+    border: 1px dashed var(--ht-accent);
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+/* Nhóm nút Sao chép */
+.pc-bank-copy-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pc-copy-btn {
+    appearance: none;
+    border: 1px solid #d5dde5;
+    background: #ffffff;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    line-height: 1.2;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+}
+
+.pc-copy-btn:hover {
+    border-color: var(--ht-accent);
+    color: var(--ht-accent);
+    background: var(--ht-accent-soft);
+}
+
+.pc-copy-btn.is-copied {
+    background: var(--ht-accent);
+    border-color: var(--ht-accent);
+    color: #ffffff;
+}
+
+/* Ô Tổng thanh toán */
+.pc-bank-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 14px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    background-color: var(--ht-accent-soft);
+    border: 1px solid var(--ht-accent-border);
+}
+
+.pc-bank-total span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.pc-bank-total strong {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--ht-accent);
+}
+
+/* Chú thích chân thẻ thông tin */
+.pc-bank-info-foot {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #f8fafc;
+    font-size: 12.5px;
+    color: #64748b;
+}
+
+.pc-bank-info-foot__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1px solid #cbd5e1;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* 9. THẺ MÃ QR */
+.pc-bank-qr-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.pc-bank-qr-card .pc-bank-card-heading {
+    width: 100%;
+    text-align: left;
+}
+
+.pc-bank-qr-frame {
+    margin: 10px auto 14px;
+    padding: 14px;
+    border-radius: 14px;
+    background: #ffffff;
+    border: 1.5px solid var(--ht-accent-border);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.pc-bank-qr-frame img {
+    display: block;
+width: 210px;
+height: 210px;
+}
+.pc-bank-qr-status {
+display: inline-flex;
+align-items: center;
+gap: 6px;
+font-size: 11.5px;
+font-weight: 800;
+letter-spacing: 0.6px;
+color: var(--ht-accent);
+margin-bottom: 6px;
+}
+.pc-bank-qr-status i {
+width: 7px;
+height: 7px;
+border-radius: 50%;
+background-color: var(--ht-accent);
+display: inline-block;
+}
+.pc-bank-qr-caption {
+margin: 0;
+font-size: 12.5px;
+color: #475569;
+line-height: 1.45;
+}
+.pc-bank-qr-unavailable {
+padding: 28px 16px;
+border-radius: 10px;
+background: #f8fafc;
+border: 1px dashed #cbd5e1;
+color: #475569;
+font-size: 13.5px;
+}
+.pc-bank-qr-unavailable strong {
+display: block;
+margin-bottom: 4px;
+color: #0f172a;
+}
+/* 10. KHUNG LƯU Ý MÔ PHỎNG & NÚT XÁC NHẬN */
+.pc-bank-disclaimer {
+margin-top: 22px;
+padding: 13px 16px;
+border-radius: 10px;
+background: #fffbeb;
+border: 1px solid #fde68a;
+color: #92400e;
+font-size: 13px;
+line-height: 1.5;
+}
+.pc-bank-confirm-form {
+margin-top: 18px;
+}
+.pc-bank-submit {
+width: 100%;
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 10px;
+padding: 15px 24px;
+border: none;
+border-radius: 12px;
+background-color: var(--ht-accent);
+color: #ffffff;
+font-size: 16px;
+font-weight: 700;
+cursor: pointer;
+box-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
+transition: background-color 0.2s ease, transform 0.15s ease;
+}
+.pc-bank-submit:hover {
+background-color: var(--ht-accent-hover);
+transform: translateY(-1px);
+}
+.pc-bank-back {
+display: block;
+text-align: center;
+margin-top: 16px;
+font-size: 13.5px;
+font-weight: 600;
+color: #64748b;
+text-decoration: none;
+transition: color 0.15s ease;
+}
+.pc-bank-back:hover {
+color: var(--ht-accent);
+}
+/* 11. FOOTER */
+.pc-bank-footer {
+margin-top: 24px;
+padding-top: 16px;
+border-top: 1px solid #eef2f6;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 4px;
+text-align: center;
+font-size: 12px;
+color: #94a3b8;
+}
+.pc-bank-footer span:first-child {
+font-weight: 700;
+color: #64748b;
+letter-spacing: 0.5px;
+}
+/* 12. RESPONSIVE TRÊN ĐIỆN THOẠI */
+@media (max-width: 768px) {
+.pc-bank-shell {
+padding: 20px 18px;
+}
+.pc-bank-head,
+.pc-bank-titlebar {
+flex-direction: column;
+align-items: flex-start;
+}
+.pc-bank-detail {
+grid-template-columns: 1fr;
+}
+.pc-bank-total strong {
+font-size: 18px;
+}
+}
+
+/* =========================================================
+   KHUNG CHỌN 4 NGÂN HÀNG TẠI BƯỚC CHECKOUT (payment_option.tpl)
+   ========================================================= */
+.pc-checkout-bank {
+    margin: 12px 0 8px;
+    padding: 16px;
+    border-radius: 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+}
+
+.pc-checkout-bank__intro {
+    margin-bottom: 14px;
+}
+
+.pc-checkout-bank__intro strong {
+    display: block;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 3px;
+}
+
+.pc-checkout-bank__intro span {
+    display: block;
+    font-size: 12.5px;
+    color: #64748b;
+    line-height: 1.45;
+}
+
+.pc-checkout-bank__cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+@media (max-width: 576px) {
+    .pc-checkout-bank__cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+.pc-checkout-bank__card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    min-height: 54px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1.5px solid #cbd5e1;
+    background: #ffffff;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.18s ease;
+    outline: none;
+}
+
+.pc-checkout-bank__card:hover {
+    border-color: #94a3b8;
+    background: #f1f5f9;
+}
+
+/* Trạng thái khi được chọn (JS gán aria-pressed="true" hoặc class is-selected/active) */
+.pc-checkout-bank__card[aria-pressed="true"],
+.pc-checkout-bank__card.is-selected,
+.pc-checkout-bank__card.active {
+    border-color: #007a3d;
+    background: #eef8f2;
+    box-shadow: 0 2px 8px rgba(0, 122, 61, 0.14);
+}
+
+/* Logo Vietcombank */
+.pc-checkout-bank__logo {
+    height: 24px;
+    max-width: 125px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Wordmark các ngân hàng MB, VietinBank, VPBank */
+.pc-checkout-bank__wordmark {
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+    line-height: 1.2;
+}
+
+.pc-checkout-bank__wordmark--mb {
+    color: #141ed2;
+}
+
+.pc-checkout-bank__wordmark--mb small {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.pc-checkout-bank__wordmark--vietin {
+    color: #005aab;
+}
+
+.pc-checkout-bank__wordmark--vp {
+    color: #e31b23;
+}
+
+/* Nhãn "✓ Đã chọn" chỉ hiện khi thẻ được chọn */
+.pc-checkout-bank__selected {
+    display: none;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #007a3d;
+    background: #dcfce7;
+    padding: 3px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.pc-checkout-bank__card[aria-pressed="true"] .pc-checkout-bank__selected,
+.pc-checkout-bank__card.is-selected .pc-checkout-bank__selected,
+.pc-checkout-bank__card.active .pc-checkout-bank__selected {
+    display: inline-block;
+}
+
+.pc-checkout-bank__hint {
+    margin: 12px 0 0;
+    font-size: 12.5px;
+    color: #475569;
+    line-height: 1.45;
+}

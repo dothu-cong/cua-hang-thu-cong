@@ -1,0 +1,49 @@
+/* theme.css - PrestaShop Classic + Pastel Pink Add to Cart & Checkout */
+.add-to-cart,button.add-to-cart,a.add-to-cart,button[data-button-action="add-to-cart"],#add-to-cart-or-refresh .add-to-cart,#add-to-cart-or-refresh button,.product-add-to-cart button,.product-actions button.add-to-cart,.quickview .add-to-cart,.modal .btn-primary[data-button-action="add-to-cart"],.js-product-miniature .add-to-cart,.cart-detailed-actions .btn-primary,#order .btn-primary,#checkout .btn-primary,.btn.btn-primary.continue,button[name="confirmDeliveryOption"],#payment-confirmation button[type="submit"],.js-terms+.ps-shown-by-js button,#blockcart-modal .btn-primary,.btn-primary{background-color:#f4a7c1!important;border-color:#f4a7c1!important;color:#4a2c2a!important}
+.add-to-cart:hover,.add-to-cart:focus,button.add-to-cart:hover,a.add-to-cart:hover,button[data-button-action="add-to-cart"]:hover,#add-to-cart-or-refresh button:hover,.product-add-to-cart button:hover,.quickview .add-to-cart:hover,.cart-detailed-actions .btn-primary:hover,#order .btn-primary:hover,#checkout .btn-primary:hover,.btn.btn-primary.continue:hover,button[name="confirmDeliveryOption"]:hover,#payment-confirmation button[type="submit"]:hover,#blockcart-modal .btn-primary:hover,.btn-primary:hover,.btn-primary:focus,.btn-primary:active{background-color:#e589a9!important;border-color:#e589a9!important;color:#fff!important}
+.add-to-cart i,button[data-button-action="add-to-cart"] i,.cart-detailed-actions .btn-primary i,#checkout .btn-primary i,.btn-primary .material-icons{color:currentColor!important}
+/* Nut CONTINUE o buoc Personal Information / Addresses + link xanh o checkout */
+#checkout-personal-information-step .btn,
+#checkout-personal-information-step .btn-primary,
+#checkout-personal-information-step button[type="submit"],
+#checkout-addresses-step .btn,
+#checkout-addresses-step .btn-primary,
+#checkout-addresses-step button[type="submit"],
+.js-customer-form button[type="submit"],
+.js-customer-form .btn-primary,
+#customer-form button[type="submit"],
+#customer-form .btn-primary,
+.checkout-step .btn-primary,
+.checkout-step button[type="submit"],
+.step-content .btn-primary,
+.step-content button[type="submit"],
+.form-footer button[type="submit"],
+.form-footer .btn-primary {
+  background: #f4a7c1 !important;
+  background-color: #f4a7c1 !important;
+  border-color: #f4a7c1 !important;
+  color: #4a2c2a !important;
+}
+
+#checkout-personal-information-step .btn:hover,
+#checkout-personal-information-step button[type="submit"]:hover,
+#checkout-addresses-step .btn:hover,
+#checkout-addresses-step button[type="submit"]:hover,
+.js-customer-form button[type="submit"]:hover,
+#customer-form button[type="submit"]:hover,
+.checkout-step .btn-primary:hover,
+.checkout-step button[type="submit"]:hover,
+.form-footer button[type="submit"]:hover {
+  background: #e589a9 !important;
+  background-color: #e589a9 !important;
+  border-color: #e589a9 !important;
+  color: #ffffff !important;
+}
+
+/* Neu muon doi luon chu xanh "thuu Dang" / "Log out" sang hong dam */
+.identity a,
+.js-customer-form a,
+.checkout-step a:not(.btn) {
+  color: #d96b94 !important;
+}
+
